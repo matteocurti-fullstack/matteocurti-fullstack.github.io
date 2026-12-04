@@ -81,3 +81,13 @@ Il backlog, le regole editoriali e le bozze non ancora pubblicate vivono in
 non sono inclusi nella build del sito: una guida diventa pubblica soltanto dopo
 revisione, integrazione in `src/content.ts`, creazione della pagina statica SEO
 e aggiornamento della sitemap.
+
+## Copyright and Usage
+
+Copyright (c) 2026 Matteo Curti. All rights reserved.
+
+This public portfolio repository contains original materials and software protected by copyright law.
+
+Except for permissions expressly granted under the applicable GitHub Terms of Service (including the right to view and fork this public repository within GitHub), no general license is granted to reproduce, modify, distribute, sublicense or commercially exploit the original works without explicit written permission from the copyright holder.
+
+Third-party materials remain subject to their respective copyright and license terms. See the [LICENSE](LICENSE) file for the applicable copyright notice.
